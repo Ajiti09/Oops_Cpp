@@ -1,2 +1,2 @@
-# Oops_Cpp
+# Oops Cpp
 Projects done while studying Object Oriented Programming in Cpp.
